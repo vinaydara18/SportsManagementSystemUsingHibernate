@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+	"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping>
+	<class name="com.codegnan.entity.Player" table="player">
+		<id name="id" column="pid"/>
+		<property name="name" column="pname"/>
+		<property name="age" column="page"/>
+		<property name="sport" column="psport"/>
+		<property name="salary" column="psalary"/>
+	</class>
+</hibernate-mapping>
